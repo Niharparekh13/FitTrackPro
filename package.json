@@ -1,0 +1,25 @@
+{
+  "name": "fittrackpro-fullstack",
+  "private": true,
+"scripts": {
+  "test": "npm run test:backend && npm run test:e2e",
+
+  "test:backend": "cd api && npm test",
+
+ "test:e2e": "start-server-and-test start:all http://localhost:5017 cy:run",
+
+
+  "start:all": "concurrently \"npm run start:api\" \"npm run start:ui\"",
+
+  "start:api": "cd api && npm run dev",
+
+  "start:ui": "cd ui && npm run dev:test",
+
+  "cy:run": "cd ui && npm run test:e2e"
+},
+  "devDependencies": {
+    "concurrently": "^9.0.0",
+    "start-server-and-test": "^2.0.0",
+    "wait-on": "^9.0.3"
+  }
+}

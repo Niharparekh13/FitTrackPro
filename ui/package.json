@@ -1,0 +1,28 @@
+{
+  "name": "ui",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+"scripts": {
+  "dev": "vite",
+  "dev:test": "vite --host 127.0.0.1 --port 5017 --strictPort",
+  "build": "vite build",
+  "preview": "vite preview",
+  "test:e2e": "cypress run --browser chrome",
+  "cy:open": "cypress open"
+},
+  "dependencies": {
+    "axios": "^1.13.2",
+    "bootstrap": "^5.3.8",
+    "bootstrap-vue-3": "^0.3.12",
+    "chart.js": "^4.5.1",
+    "pinia": "^3.0.4",
+    "vue": "^3.5.24",
+    "vue-router": "^4.6.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.1.4",
+    "cypress": "^13.17.0",
+    "vite": "^5.4.10"
+  }
+}
